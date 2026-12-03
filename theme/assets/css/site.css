@@ -25,10 +25,10 @@
 }
 
 :root {
-  --paper: #f7f1e6;
-  --ink: #241910;
-  --accent: #2a3f5f;
-  --line: rgba(36,25,16,0.18);
+  --paper: #1a2744;
+  --ink: #f7f1e6;
+  --accent: #f0b429;
+  --line: rgba(247,241,230,0.28);
   --sans: "Familjen Grotesk", "Avenir Next", "Segoe UI", sans-serif;
   --serif: "Newsreader", "Iowan Old Style", Palatino, "Palatino Linotype", serif;
 }
@@ -99,11 +99,11 @@ main article h1, .piece h1 {
 
 
 .shelf { padding: 0.7rem 1.4rem 2rem; }
-.shelf h1 { font-weight: 400; font-size: 3.6rem; margin: 0; line-height: 0.9; }
-.shelf header p { font-style: italic; font-size: 1.3rem; margin: 0.25rem 0 0.7rem; }
+.shelf h1 { font-weight: 400; font-size: 3rem; margin: 0; line-height: 0.9; }
+.shelf header p { font-size: 1.2rem; margin: 0.25rem 0 0.7rem; }
 .shelf ol { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; padding: 0; margin: 0; }
 .shelf a { text-decoration: none; display: block; }
-.shelf img { width: 100%; height: 13rem; object-fit: cover; }
+.shelf img { width: 100%; height: 16rem; object-fit: cover; display: block; }
 .shelf .y { display: block; font-family: var(--sans); font-size: 0.72rem; letter-spacing: 0.1em; margin-top: 0.35rem; }
 .shelf .t { display: block; font-size: 1.45rem; }
 .shelf .s { display: block; font-size: 0.95rem; }

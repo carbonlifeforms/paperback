@@ -9,12 +9,12 @@
           "year": "2019",
           "band": "Book",
           "position": "01",
-          "summary": "A winter on a boat that did not go far.",
+          "summary": "A winter on a boat that stayed on the coast.",
           "image": {
             "path": "media/f1/f1848b377e86323e3c9a673774887cad3c0076ae92f4de91236d3baabc54e337.jpg",
             "alt": "A blue cloth book, closed."
           },
-          "body": "A winter on a boat that did not go far.\n\nThe book is in the shops that still have a table of paperbacks, and with the librarian if you ask.",
+          "body": "A winter on a boat that stayed on the coast.\n\nThe book is in the shops that still have a table of paperbacks, and with the librarian if you ask.",
           "status": "published"
         }
       },
@@ -26,12 +26,12 @@
           "year": "2022",
           "band": "Book",
           "position": "02",
-          "summary": "Two people, one kitchen, a year of meals.",
+          "summary": "Two people, one kitchen, a year.",
           "image": {
             "path": "media/99/99699742935229aada47a4c648c88319566dea8752ab93250295a78665353165.jpg",
             "alt": "Two cloth books, stacked."
           },
-          "body": "Two people, one kitchen, a year of meals.\n\nThe book is in the shops that still have a table of paperbacks, and with the librarian if you ask.",
+          "body": "Two people, one kitchen, a year.\n\nThe book is in the shops that still have a table of paperbacks, and with the librarian if you ask.",
           "status": "published"
         }
       },
@@ -43,12 +43,12 @@
           "year": "2025",
           "band": "Book",
           "position": "03",
-          "summary": "Letters that were kept, and then set into pages.",
+          "summary": "Letters she kept, printed as a book.",
           "image": {
             "path": "media/09/09c8d9393f02f1ba4f100f60dda2bf63c92494ce48f50e640216ffe1821affff.jpg",
             "alt": "A slim book on a sill."
           },
-          "body": "Letters that were kept, and then set into pages.\n\nThe book is in the shops that still have a table of paperbacks, and with the librarian if you ask.",
+          "body": "Letters she kept, printed as a book.\n\nThe book is in the shops that still have a table of paperbacks, and with the librarian if you ask.",
           "status": "published"
         }
       }
