@@ -1,0 +1,18 @@
+{
+  "collections": {
+    "posts": [
+      {
+        "id": "life",
+        "values": {
+          "title": "A life",
+          "slug": "a-life",
+          "published_at": "2026-01-01T00:00:00Z",
+          "section": "Life",
+          "summary": "Born inland. Worked in kitchens. Writes in the morning.",
+          "body": "Born inland, in a house with too many chairs. Worked in kitchens from seventeen until the first book.\n\nWrites in the morning, before the day starts asking for things. Lives now where the books are set, which is a coast, and walks as far as the bar that has shut.\n\nThere are three books. A fourth is not promised.",
+          "status": "published"
+        }
+      }
+    ]
+  }
+}

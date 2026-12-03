@@ -1,0 +1,8 @@
+<article class="piece">
+  {{ with .Item.band }}<p class="section">{{ . }}</p>{{ end }}
+  <h1>{{ .Item.title }}</h1>
+  {{ with .Item.year }}<p class="year">{{ . }}</p>{{ end }}
+  {{ with .Item.image }}<figure class="plate">{{ field "image" $.Item }}</figure>{{ end }}
+  {{ with .Item.summary }}<p class="standfirst">{{ . }}</p>{{ end }}
+  <div class="prose">{{ field "body" .Item }}</div>
+</article>

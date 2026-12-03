@@ -1,0 +1,43 @@
+{
+  "collections": {
+    "pages": [
+      {
+        "id": "read",
+        "values": {
+          "title": "Where to read them",
+          "slug": "read",
+          "body": [
+            {
+              "id": "m0",
+              "type": "richtext",
+              "text": {
+                "type": "doc",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "The bookshop on Strand Street keeps all three. The library will get one if you ask at the desk."
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "A reading is written on the front when there is one."
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "status": "published"
+        }
+      }
+    ]
+  }
+}

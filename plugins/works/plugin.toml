@@ -1,0 +1,59 @@
+# A picture, a caption, a year, a group. Jobs, gardens, rooms, cases, records.
+id = "works"
+name = "Works"
+version = 1
+runtime = "none"
+
+[[collection]]
+id = "works"
+name = "Works"
+path = "/works/{slug}"
+list_path = "/works/"
+list_template = "list.html"
+page_template = "page.html"
+title = "title"
+slug = "slug"
+status = "status"
+sort = "position"
+
+[[collection.field]]
+id = "title"
+type = "text"
+required = true
+
+[[collection.field]]
+id = "slug"
+type = "slug"
+from = "title"
+
+[[collection.field]]
+id = "year"
+type = "text"
+
+[[collection.field]]
+id = "band"
+type = "text"
+help = "A group word, such as a season, a client, or a series."
+
+[[collection.field]]
+id = "position"
+type = "text"
+help = "The order on the page. 01 comes first."
+
+[[collection.field]]
+id = "summary"
+type = "text"
+widget = "textarea"
+help = "The sentence under the title."
+
+[[collection.field]]
+id = "image"
+type = "image"
+
+[[collection.field]]
+id = "body"
+type = "markdown"
+
+[[collection.field]]
+id = "status"
+type = "status"

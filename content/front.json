@@ -1,0 +1,11 @@
+{
+  "singletons": {
+    "home": {
+      "id": "singleton",
+      "values": {
+        "name": "Helen Marr",
+        "line": "Three books."
+      }
+    }
+  }
+}

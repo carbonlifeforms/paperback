@@ -1,0 +1,17 @@
+{
+  "collections": {
+    "events": [
+      {
+        "id": "read",
+        "values": {
+          "title": "A reading",
+          "slug": "a-reading",
+          "starts": "2026-12-14T19:00:00Z",
+          "place": "The bookshop on Strand Street",
+          "summary": "Half an hour from the newest book, and questions if there are any.",
+          "status": "published"
+        }
+      }
+    ]
+  }
+}

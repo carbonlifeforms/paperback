@@ -1,0 +1,22 @@
+name = "Helen Marr"
+theme = "custom"
+
+[[plugin]]
+id = "pages"
+version = 2
+
+[[plugin]]
+id = "front"
+version = 1
+
+[[plugin]]
+id = "works"
+version = 1
+
+[[plugin]]
+id = "events"
+version = 1
+
+[[plugin]]
+id = "posts"
+version = 1

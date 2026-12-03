@@ -1,0 +1,24 @@
+{{ $home := .Site.Plugins.front.home }}
+{{ $works := .Site.Plugins.works.works }}
+{{ $events := .Site.Plugins.events.events }}
+<section class="shelf">
+  <header>
+    <h1>{{ $home.name }}</h1>
+    <p>{{ $home.line }}</p>
+  </header>
+  <ol>
+    {{ range $works }}
+    <li>
+      <a href="{{ .url }}">
+        {{ with .image }}<img src="{{ .url }}" alt="{{ .alt }}">{{ end }}
+        <span class="y">{{ .year }}</span>
+        <span class="t">{{ .title }}</span>
+        <span class="s">{{ .summary }}</span>
+      </a>
+    </li>
+    {{ end }}
+  </ol>
+  {{ range $events }}
+  <p class="reading"><a href="{{ .url }}">{{ .title }}</a> {{ .starts | date "Monday 2 January" }} · {{ .place }}</p>
+  {{ end }}
+</section>

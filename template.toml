@@ -1,0 +1,11 @@
+title = "Paperback"
+author = "SiteMill"
+source = "https://github.com/carbonlifeforms/paperback"
+release = "v1.0.0"
+order = 33
+tags = ["print"]
+screenshots = ["screenshots/home.jpg"]
+
+description = """
+Three books, where to read them, and a life in one page.
+"""

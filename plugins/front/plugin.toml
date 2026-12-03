@@ -1,0 +1,24 @@
+id = "front"
+name = "Front page"
+version = 1
+runtime = "none"
+
+[[singleton]]
+id = "home"
+name = "Front page"
+
+[[singleton.field]]
+id = "name"
+type = "text"
+required = true
+help = "The name."
+
+[[singleton.field]]
+id = "line"
+type = "text"
+help = "The line under the name."
+
+[[singleton.field]]
+id = "note"
+type = "text"
+widget = "textarea"
